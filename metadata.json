@@ -1,0 +1,6 @@
+{
+  "name": "AROGYA — AI Wellness Assistant",
+  "description": "Multi-agent AI orchestration platform delivering personalized symptom analysis, lifestyle, diet, and fitness guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
